@@ -1,0 +1,37 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<title>Hotel Room Booking Form</title>
+<style>
+  body{font-family: Arial; text-align:center;}
+  .box{width:380px; margin:auto; border:2px solid black; padding:20px;}
+  label{display:inline-block; width:130px; text-align:right;}
+  input, select, textarea{margin:5px; padding:4px;}
+  textarea{width:250px; height:60px;}
+</style>
+</head>
+<body>
+<div class="box">
+  <h2>Hotel Room Booking Form</h2>
+  <form>
+    <label>Full Name:</label><input type="text" required><br>
+    <label>Email:</label><input type="email" required><br>
+    <label>Phone:</label><input type="tel" required><br>
+    <label>Check-in Date:</label><input type="date" required><br>
+    <label>Check-out Date:</label><input type="date" required><br>
+    <label>Room Type:</label>
+    <select>
+      <option>Single Room</option>
+      <option>Double Room</option>
+      <option>Deluxe Room</option>
+      <option>Suite</option>
+    </select><br>
+    <label>Number of Guests:</label><input type="number" min="1"><br>
+    <label>Special Requests:</label><br>
+    <textarea placeholder="Enter your requests"></textarea><br>
+    <input type="submit" value="Book Now">
+    <input type="reset" value="Reset Form">
+  </form>
+</div>
+</body>
+</html>

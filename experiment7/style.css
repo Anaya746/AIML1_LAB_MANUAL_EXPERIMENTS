@@ -1,0 +1,13 @@
+body{font-family: Arial;}
+.container{width:800px; margin:auto; border:1px solid black; padding:10px;}
+header{display:block; background:#d3d3d3; text-align:center; padding:5px;}
+
+/* inline-block */
+.menu1 a{display:inline-block; background:#add8e6; padding:8px; margin:5px; text-decoration:none; color:black;}
+
+/* float */
+.menu2 a{float:left; display:block; background:#90ee90; padding:8px; margin:5px; text-decoration:none; color:black;}
+
+/* clear */
+.clear{clear:both;}
+span{ display:inline; }
